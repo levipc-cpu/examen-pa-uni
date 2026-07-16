@@ -40,12 +40,7 @@ public class tema2 {
 				Mostrartop3(nombre, suscriptores);
 				break;
 			case 5:
-				try {
-					Consultaralcommunitymanager(null);
-				} catch (Exception e) {
-					
-					e.printStackTrace();
-				}
+			
 				break;
 			case 6:
 				System.out.println("Programa finalizado");
